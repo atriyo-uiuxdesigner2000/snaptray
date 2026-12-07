@@ -1,0 +1,6 @@
+{
+  "name": "SnapTray — Today's Screenshots",
+  "description": "Fast, local-first screenshot tray with instant access, collapsible edge drawer, and Today/Yesterday filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
